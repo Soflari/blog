@@ -1,0 +1,27 @@
+MathJax 3.2.2 — local copy
+==========================
+
+Upstream project: https://github.com/mathjax/MathJax-src
+Project home:     https://www.mathjax.org/
+Copyright:        The MathJax Consortium and contributors
+Vendored from:    npm package `mathjax-full` 3.2.2, file `es5/tex-svg-full.js`
+License:          Apache License 2.0 (see the bundled LICENSE file)
+
+Why this copy exists
+--------------------
+The site used to load MathJax from cdn.jsdelivr.net at page load time. When
+that CDN was unreachable, formulas stayed as raw TeX. Shipping the browser
+bundle with the site makes formula rendering independent of that CDN.
+
+Files
+-----
+tex-svg-full.js  TeX input + SVG output browser bundle, includes all built-in
+                 TeX extensions. Copied byte-for-byte from the source package.
+   size:   2275113 bytes
+   SHA-256: A4354FF94FD868AEA0CC6EAAA79A57FDA0588646FC46EE3700A349EE0A11CBE6
+
+LICENSE          Apache License 2.0, copied byte-for-byte from the source package.
+   size:   11358 bytes
+   SHA-256: CFC7749B96F63BD31C3C42B5C471BF756814053E847C10F3EB003417BC523D30
+
+No changes were made to either file.
