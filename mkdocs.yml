@@ -31,6 +31,7 @@ plugins:
   - meta                                 # 读取 .meta.yml 为目录下所有页面批量注入 front matter（用于开启评论）
   - blog:
       post_readtime: false               # 关闭阅读时长估算（对中文不可靠）
+      post_excerpt: required             # 每篇已发布文章都要写 <!-- more --> 摘要分隔标记；漏写则构建失败
   - tags                                 # 博客文章的标签功能依赖此插件
   - search
 
