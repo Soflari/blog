@@ -80,8 +80,7 @@ extra_css:
 exclude_docs: |
   sdlc/
 
-# 导航（博客文章由 blog 插件自动接入，不要手工列出）
+# 导航（只保留首页 / 博客两个入口；文章列表、归档、分类均由 blog 插件生成，不手工加入侧栏）
 nav:
   - 首页: index.md
-  - 博客:
-      - blog/index.md
+  - 博客: blog/index.md
