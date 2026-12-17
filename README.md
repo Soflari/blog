@@ -55,7 +55,9 @@ git push
 docs/
 ├── index.md                  # 首页
 ├── assets/                    # 图片等素材（按需创建）
-├── javascripts/mathjax.js    # 公式渲染配置
+├── javascripts/
+│   ├── mathjax.js            # 公式渲染配置
+│   └── mathjax/              # MathJax 3.2.2 本地脚本包、LICENSE、SOURCE.txt
 └── blog/
     ├── .authors.yml          # 作者信息
     └── posts/                # 所有文章
@@ -75,7 +77,12 @@ docs/
 - 单篇关闭：在该文章 front matter 加 `comments: false`
 - 评论主题自动跟随站点亮暗色切换
 
+## 公式渲染
+
+公式由随站点发布的 MathJax 3.2.2（`docs/javascripts/mathjax/tex-svg-full.js`，Apache-2.0）在浏览器中本地渲染，不依赖外部 CDN，断网时也能显示。版本、来源和校验值见 `docs/javascripts/mathjax/SOURCE.txt`。
+
+评论所需的 giscus 和作者头像仍是外链资源，需要联网。
+
 ## 已知局限
 
 - 站内搜索基于 lunr，中文分词能力有限：整词命中可用，模糊/语义检索效果一般；后续如需更好的中文搜索可考虑接入第三方方案
-- 公式由 MathJax（CDN 加载）在前端渲染，无网络时公式不显示，其余内容不受影响
